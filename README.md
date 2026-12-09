@@ -4,7 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Turning+ideas+into+working+systems.;Making+algorithms+do+cool+things.;Probably+debugging+something.;Welcome+to+my+digital+lab." alt="Animated introduction"/>
 
-![Visitors](https://komarev.com/ghpvc/?username=Iamnamanpanday&style=for-the-badge&color=blueviolet)
 [![Repositories](https://img.shields.io/badge/Explore-Repositories-171515?style=for-the-badge&logo=github)](https://github.com/Iamnamanpanday/?tab=repositories)
 ![Status](https://img.shields.io/badge/Status-Always%20Building-6366f1?style=for-the-badge)
 
